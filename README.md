@@ -22,3 +22,7 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
+
+## how to run: 
+run server: npm run serve
+run logger: npm run start-logger
